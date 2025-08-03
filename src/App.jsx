@@ -9,8 +9,8 @@ const data2 = createContext();
 // Local App component
 const App = () => {
 
-  const FirstName = "Wahid"
-  const gender = "Male"
+  const FirstName = "Samrin"
+  const gender = "female"
 
   return (
     <div>
